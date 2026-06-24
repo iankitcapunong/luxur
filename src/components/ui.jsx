@@ -106,7 +106,7 @@ export function VideoBg({ src, poster, className = '', preload = 'auto' }) {
   useEffect(() => {
     const v = ref.current
     if (!v) return
-    // React doesn't reliably set the `muted` IDL property — set it directly so autoplay is allowed.
+    // React doesn't reliably set the `muted` IDL property, set it directly so autoplay is allowed.
     v.muted = true
     v.defaultMuted = true
     const tryPlay = () => {

@@ -21,7 +21,7 @@ function ServicesHero() {
           <LineMask lines={['Every detail', 'attended.']} stagger={0.1} mount lineClass="text-cream" />
         </h1>
         <p className="mt-8 max-w-xl text-lg leading-relaxed text-cream/85 md:text-xl">
-          Every journey begins with a luxury chauffeur — uniformed, DBS checked, NDA bound, and
+          Every journey begins with a luxury chauffeur, uniformed, DBS checked, NDA bound, and
           trained for the quiet things: the chilled water, the door already open, the unspoken route.
         </p>
         <GoldRule className="mt-12" />

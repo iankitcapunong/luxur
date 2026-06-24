@@ -62,7 +62,7 @@ export default function Clients() {
         <Marquee items={HOTELS} duration={42} />
       </section>
 
-      {/* Testimonials — large stacked */}
+      {/* Testimonials, large stacked */}
       <section className="container-luxe py-24 md:py-36">
         <Reveal>
           <Kicker>In their words</Kicker>

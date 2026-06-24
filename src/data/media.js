@@ -1,4 +1,4 @@
-// Local assets — explicit imports so only what's used gets bundled.
+// Local assets, explicit imports so only what's used gets bundled.
 
 // Images
 import vclassVip from '../Images/vclass_vip_tower_bridge.png'

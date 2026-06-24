@@ -84,7 +84,7 @@ export default function Future() {
             </Reveal>
             <Reveal delay={0.15}>
               <p className="mt-7 max-w-md text-lg leading-relaxed text-muted">
-                We intend to be here for many years to come — refining the service, lowering its footprint, and holding the standard at every arrival.
+                We intend to be here for many years to come, refining the service, lowering its footprint, and holding the standard at every arrival.
               </p>
             </Reveal>
             <Reveal delay={0.25}>

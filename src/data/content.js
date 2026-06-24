@@ -1,5 +1,5 @@
-// All site content — extracted & curated from the reference brand
-// "Luxury Transport Ltd. — Discretion. Punctuality. Composure."
+// All site content, extracted & curated from the reference brand
+// "Luxury Transport Ltd., Discretion. Punctuality. Composure."
 
 export const BRAND = {
   name: 'Luxury Transport',
@@ -64,7 +64,7 @@ export const SERVICES = [
     short: 'Tinted glass, NDAs as standard.',
     body: 'Festival, label and talent transfers, we handle these often. Tinted glass, NDAs as standard, paparazzi-aware route planning on request. Share the run sheet and we will fit around it discreetly.',
     detail:
-      'Our luxury chauffeurs are DBS checked, uniformed and NDA bound, chosen for composure as much as skill. Day rates, board pickups, festival transfers and paparazzi-aware routes — all handled with the kind of discretion that keeps your name out of the conversation.',
+      'Our luxury chauffeurs are DBS checked, uniformed and NDA bound, chosen for composure as much as skill. Day rates, board pickups, festival transfers and paparazzi-aware routes, all handled with the kind of discretion that keeps your name out of the conversation.',
   },
   {
     id: 'weddings-events',
@@ -295,12 +295,12 @@ export const ENQUIRY = {
 }
 
 export const AIRPORT_ROUTES = [
-  'Heathrow (LHR) — Mayfair',
-  'Heathrow (LHR) — Knightsbridge',
-  'Heathrow (LHR) — Belgravia',
-  'Gatwick (LGW) — Mayfair',
-  'London City (LCY) — Knightsbridge',
-  'Gatwick (LGW) — Belgravia',
+  'Heathrow (LHR), Mayfair',
+  'Heathrow (LHR), Knightsbridge',
+  'Heathrow (LHR), Belgravia',
+  'Gatwick (LGW), Mayfair',
+  'London City (LCY), Knightsbridge',
+  'Gatwick (LGW), Belgravia',
 ]
 
 export const STATS = [

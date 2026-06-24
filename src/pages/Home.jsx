@@ -27,7 +27,7 @@ function Hero() {
 
   return (
     <section ref={ref} className="relative isolate h-[100svh] min-h-[640px] w-full overflow-hidden">
-      {/* Background — cinematic video */}
+      {/* Background, cinematic video */}
       <motion.div style={{ y, scale }} className="absolute inset-0 z-0">
         <VideoBg src={VID.hero} poster={IMG.heroPoster} />
         <div className="absolute inset-0 bg-gradient-to-b from-ink/55 via-ink/35 to-ink/85" />
@@ -246,7 +246,7 @@ function Cabin() {
             <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-ink">
               <img
                 src={IMG.cabinMain}
-                alt="Inside the cabin — the Mercedes VIP interior"
+                alt="Inside the cabin, the Mercedes VIP interior"
                 className="h-full w-full object-cover"
                 style={{
                   transformOrigin: `${fx}% ${fy}%`,
